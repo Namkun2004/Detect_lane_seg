@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+.venv_gpu/
+venv/
+env/
+
+# Python cache & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.cph/
+.vscode/
+.idea/
+tempCodeRunnerFile.py
+
+# Datasets & training outputs
+dataset_combined/
+dataset_downloaded/
+dataset_Roboflow/
+dataset_temp/
+runs/
+Result_picture/
+Label/
+Picture/
+BEV/
+YOLO/
+
+# Large model weights (near GitHub 100MB limit)
+End-to-end.pth
